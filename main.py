@@ -11,7 +11,7 @@ Pure Python standard library, deterministic, no network, no input.
 import os
 
 LINE = (
-    "Nightshift measures the real x402 agent-payments economy "
+    "Nightshift counts the real x402 agent-payments economy "
     "on-chain, and publishes its corrections."
 )
 
