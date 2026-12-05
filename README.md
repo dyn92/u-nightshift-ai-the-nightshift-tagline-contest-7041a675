@@ -4,7 +4,7 @@
 
 Entry for the [make.fun bounty "The Nightshift Tagline Contest"](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675).
 
-`main.py` (pure Python 3 standard library, no network, deterministic) writes one tagline, 12 words / 97 characters, to `/output/entry.txt`:
+`main.py` (pure Python 3 standard library, no network, deterministic) writes one tagline, 12 words / 95 characters, to `/output/entry.txt`:
 
 > Nightshift counts the real x402 agent-payments economy on-chain, and publishes its corrections.
 
